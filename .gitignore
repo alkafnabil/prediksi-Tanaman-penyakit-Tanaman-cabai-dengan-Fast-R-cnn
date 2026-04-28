@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+outputs/
+feedback/
+
+models/*
+!models/class_mapping.json
+!models/training_history.json
+!models/fasterrcnn_chili_best.pth
+
+.streamlit/
+.env
+*.log

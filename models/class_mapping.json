@@ -1,0 +1,19 @@
+{
+  "background_label": 0,
+  "label_to_class": {
+    "1": "cabai sehat",
+    "2": "dauncabai sehat",
+    "3": "leaf curl",
+    "4": "leaf spot",
+    "5": "whitefly",
+    "6": "yellowish"
+  },
+  "class_to_label": {
+    "cabai sehat": 1,
+    "dauncabai sehat": 2,
+    "leaf curl": 3,
+    "leaf spot": 4,
+    "whitefly": 5,
+    "yellowish": 6
+  }
+}
